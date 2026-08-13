@@ -1,0 +1,25 @@
+{
+  "name": "Clio - Estudos de História",
+  "short_name": "Clio",
+  "description": "Aplicativo offline para pesquisa, anotações e resumos de História, feito para professoras e estudantes de História.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5ead2",
+  "theme_color": "#5b2d1e",
+  "icons": [
+    {
+      "src": "Img2745.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "Img2746.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
